@@ -34,14 +34,6 @@ const MEMBERS = [
     bio: "Kehinde graduated from the University of Ibadan, Nigeria, with a B.Sc. in Biochemistry. Before joining JAX, she worked as a research assistant at the Center for Genomics Research and Innovation, where she took a keen interest in Genomics and Bioinformatics. Her research projects focused on environmental microbiome, computational drug discovery, and cattle genomics. Now a graduate student in the Tewhey lab, Kehinde studies the role of non-coding variants in modulating the regulatory networks in complex traits. She is also interested in understanding how the process of evolution readapts important regulatory networks across several organisms. In her free time, she enjoys watching action movies and loves trying out new food — she could also be a great cook when she wants to.",
   },
   {
-    name: "John Butts",
-    role: "Graduate Student",
-    image: "assets/members/john.jpg",
-    altImage: "assets/members/john_alt.jpg",
-    email: "john.butts (at) jax.org",
-    bio: "John graduated from University of Dayton with a B.S./M.S. in Biology where he first began his interest in gene regulation, particularly cis-regulatory elements. He then worked at Dr. Victoria Meller's lab at Wayne State University as Lab Manager and Research Assistant. As a PhD student, John hopes to continue to probe the logic underlying CREs and how advancements in experimental methods can enhance this study.",
-  },
-  {
     name: "Rodrigo Castro",
     role: "Associate Computational Scientist",
     image: "assets/members/rodrigo.jpg",
@@ -485,6 +477,12 @@ const BANNERS = {
 };
 
 const ALUMNI = [
+  {
+    name: "John Butts",
+    labRole: "Graduate Student",
+    years: "2020 – 2025",
+    nowAt: "Postdoctoral Fellow, Reilly Lab (Yale)",
+  },
   {
     name: "Hannah Dewey",
     labRole: "Data Analyst",
